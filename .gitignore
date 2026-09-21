@@ -33,3 +33,7 @@ node_modules/
 terraform/.terraform/
 terraform/.terraform.lock.hcl
 terraform/.build/
+
+# voice console (local tool): session pointer and personal overrides
+console/.session.json
+console/config.json
